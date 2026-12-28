@@ -39,6 +39,10 @@ Using the pre-installed server image
 Create a swap file
 ------------------
 
+.. note::
+    Since Ubuntu 24.04.5 LTS the preinstalled image already provides a swap
+    file.
+
 The available RAM of the LicheeRV is quite small. It is advisable to create a
 swap file.
 

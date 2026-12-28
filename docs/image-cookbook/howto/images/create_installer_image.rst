@@ -109,7 +109,7 @@ Here are some useful property combinations:
 +----------------------------+---------------+------------+-------------+
 
 For a full overview consult the livecd-rootfs source code available at
-https://git.launchpad.net/ubuntu/+source/livecd-rootfs.
+https://git.launchpad.net/livecd-rootfs.
 
 There are significant changes between the livecd-rootfs packages of different
 Ubuntu releases.
